@@ -1,17 +1,17 @@
 {
- "key": "5e33982a",
- "stars": 2,
- "contributions": 69,
+ "key": "6537e20f",
+ "stars": 1,
+ "contributions": 61,
  "repos": 14,
  "followers": 10,
  "languages": [
   [
    "HTML",
-   145162
+   145745
   ],
   [
    "JavaScript",
-   46011
+   62783
   ],
   [
    "CSS",
@@ -124,12 +124,12 @@
     "today": false
    },
    {
-    "c": 17,
+    "c": 0,
     "day": 27,
     "today": false
    },
    {
-    "c": 0,
+    "c": 9,
     "day": 28,
     "today": true
    }
@@ -161,21 +161,21 @@
  ],
  "all": [
   {
-   "name": "nihabali.github.io",
-   "url": "https://github.com/nihabali/nihabali.github.io",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
    "name": "Termux",
    "url": "https://github.com/nihabali/Termux",
    "text": "",
    "fork": false,
    "stars": 1,
    "language": null,
+   "topics": []
+  },
+  {
+   "name": "nihabali.github.io",
+   "url": "https://github.com/nihabali/nihabali.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
    "topics": []
   },
   {
