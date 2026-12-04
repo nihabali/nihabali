@@ -1,9 +1,9 @@
 {
- "key": "87957bd4",
- "stars": 1,
+ "key": "bac6a290",
+ "stars": 3,
  "contributions": 61,
  "repos": 14,
- "followers": 10,
+ "followers": 11,
  "languages": [
   [
    "HTML",
@@ -121,9 +121,13 @@
    {
     "c": 0,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
@@ -153,21 +157,30 @@
  ],
  "all": [
   {
-   "name": "Termux",
-   "url": "https://github.com/nihabali/Termux",
+   "name": "nihabali.github.io",
+   "url": "https://github.com/nihabali/nihabali.github.io",
    "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "nihabali",
+   "url": "https://github.com/nihabali/nihabali",
+   "text": "My GitHub Profile README",
    "fork": false,
    "stars": 1,
    "language": null,
    "topics": []
   },
   {
-   "name": "nihabali.github.io",
-   "url": "https://github.com/nihabali/nihabali.github.io",
+   "name": "Termux",
+   "url": "https://github.com/nihabali/Termux",
    "text": "",
    "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
+   "stars": 1,
+   "language": null,
    "topics": []
   },
   {
@@ -255,15 +268,6 @@
    "name": "Test",
    "url": "https://github.com/nihabali/Test",
    "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "nihabali",
-   "url": "https://github.com/nihabali/nihabali",
-   "text": "My GitHub Profile README",
    "fork": false,
    "stars": 0,
    "language": null,
