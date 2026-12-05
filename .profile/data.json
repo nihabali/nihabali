@@ -1,5 +1,5 @@
 {
- "key": "bac6a290",
+ "key": "8345feaf",
  "stars": 3,
  "contributions": 61,
  "repos": 14,
@@ -126,9 +126,13 @@
    {
     "c": 0,
     "day": 4,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 5,
+    "today": true
+   }
   ]
  ],
  "streak": {
