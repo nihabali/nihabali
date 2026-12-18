@@ -1,10 +1,14 @@
 {
- "key": "1ff21904",
+ "key": "b633d66d",
  "stars": 3,
- "contributions": 65,
+ "contributions": 67,
  "repos": 15,
  "followers": 13,
  "languages": [
+  [
+   "Kotlin",
+   483957
+  ],
   [
    "HTML",
    145745
@@ -124,7 +128,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 3,
     "day": 18,
     "today": true
    },
@@ -184,12 +188,12 @@
    "topics": []
   },
   {
-   "name": "Librix",
-   "url": "https://github.com/nihabali/Librix",
-   "text": "",
+   "name": "librix",
+   "url": "https://github.com/nihabali/librix",
+   "text": "beta",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "Kotlin",
    "topics": []
   },
   {
