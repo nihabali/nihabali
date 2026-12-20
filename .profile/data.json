@@ -1,9 +1,9 @@
 {
- "key": "7dceb360",
+ "key": "81d6eb29",
  "stars": 3,
  "contributions": 77,
  "repos": 15,
- "followers": 13,
+ "followers": 14,
  "languages": [
   [
    "Kotlin",
@@ -27,43 +27,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 29,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 30,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 1,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 2,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 3,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 4,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 5,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -135,8 +98,21 @@
    {
     "c": 10,
     "day": 19,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
